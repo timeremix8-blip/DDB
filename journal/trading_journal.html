@@ -107,6 +107,15 @@
   .pc { display: flex; flex-direction: column; }
   .pcf { font-size: 8pt; padding: 0.8mm 2mm; line-height: 1.7; }
   .pc .chk { width: 2.6mm; height: 2.6mm; margin-right: 0.5mm; }
+  .dr th, .dr td { font-size: 7.6pt; padding: 0.3mm 0.8mm; }
+  .dr .kk { font-size: 12pt; font-weight: 700; line-height: 1.1; }
+  .dr .ks { font-size: 6.4pt; font-weight: 400; color: #444; height: 4mm; }
+  .dr td { height: 10.1mm; vertical-align: middle; }
+  .dr .mk { text-align: center; color: #555; letter-spacing: 0.6mm; font-size: 7.4pt; }
+  .dr .day { text-align: center; font-weight: 700; font-size: 10pt; background: #f3f3f3; }
+  .dr .ss { color: #444; }
+  .dr .jd { text-align: center; color: #555; font-size: 7.2pt; }
+  .dr tr.dstart td { border-top: 1.6px solid #111; }
 </style>
 </head>
 <body>
@@ -354,6 +363,54 @@
   <div class="pcf">종목 <span class="blank" style="min-width:14mm"></span> 날짜 <span class="blank" style="min-width:16mm"></span><br>돌파 <span class="chk"></span>상단 <span class="chk"></span>하단 &nbsp;고가 <span class="blank" style="min-width:12mm"></span> 저가 <span class="blank" style="min-width:12mm"></span></div>
   <div class="grid" style="flex:1"></div>
   <div class="pcf" style="border-top:1px solid #333">그 뒤 박스에서 <span class="chk"></span>지지 <span class="chk"></span>저항 <span class="chk"></span>반응 없음</div></div></div>
+</section>
+
+<!-- ============ 7가지 매일 체크 연습 ============ -->
+<section class="page">
+  <div class="title-row">
+    <h1>더 · 캔 · 이 · 지 · 추 · 격 · 깨 &nbsp;매일 체크 연습</h1>
+    <div class="meta"><span>20<span class="blank" style="min-width:8mm"></span>년 <span class="blank" style="min-width:8mm"></span>월 <span class="blank" style="min-width:8mm"></span>주차</span></div>
+  </div>
+  <div class="memo" style="font-size:8.4pt">매일 3개 장마다 7가지를 빠르게 체크한다. 칸마다 <b>매(매수) · 도(매도) · –(중립)</b> 중 하나에 동그라미. 같은 방향 <b>3개 이상</b>이면 우위. 장이 끝난 뒤 판단이 맞았는지 <b>O · X</b>. &nbsp;1시간봉 기준.</div>
+  <div class="sec">
+    <table class="ck dr"><tr><th rowspan="2" style="width:9mm">요일</th><th rowspan="2" style="width:9mm">장</th><th class="kh"><div class="kk">더</div></th><th class="kh"><div class="kk">캔</div></th><th class="kh"><div class="kk">이</div></th><th class="kh"><div class="kk">지</div></th><th class="kh"><div class="kk">추</div></th><th class="kh"><div class="kk">격</div></th><th class="kh"><div class="kk">깨</div></th><th colspan="2" style="width:20mm">개수</th><th rowspan="2" style="width:22mm">판단</th><th rowspan="2" style="width:15mm">결과</th></tr><tr><th class="ks">볼린저 터치</th><th class="ks">1H 장대봉</th><th class="ks">20선</th><th class="ks">LVP 매물대</th><th class="ks">20·120 배열</th><th class="ks">다이버전스</th><th class="ks">시작 캔들</th><th class="ks">매수</th><th class="ks">매도</th></tr>
+<tr class="dstart"><td rowspan="3" class="day">월</td><td class="center ss">아</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">유</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">미</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr class="dstart"><td rowspan="3" class="day">화</td><td class="center ss">아</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">유</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">미</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr class="dstart"><td rowspan="3" class="day">수</td><td class="center ss">아</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">유</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">미</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr class="dstart"><td rowspan="3" class="day">목</td><td class="center ss">아</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">유</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">미</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr class="dstart"><td rowspan="3" class="day">금</td><td class="center ss">아</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">유</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">미</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr class="dstart"><td rowspan="3" class="day">토</td><td class="center ss">아</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">유</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">미</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr class="dstart"><td rowspan="3" class="day">일</td><td class="center ss">아</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">유</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+<tr><td class="center ss">미</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center jd">O · X</td></tr>
+    </table>
+  </div>
+  <div class="row" style="flex:1">
+    <div class="sec">
+      <div class="sec-h">이번 주 연습 결과</div>
+      <table class="num">
+        <tr><td class="lbl">연습 횟수</td><td style="text-align:right">회</td><td class="lbl">맞힘 (O)</td><td style="text-align:right">회</td></tr>
+        <tr><td class="lbl">관망 판단</td><td style="text-align:right">회</td><td class="lbl">적중률</td><td style="text-align:right">%</td></tr>
+      </table>
+    </div>
+    <div class="sec" style="display:flex;flex-direction:column">
+      <div class="sec-h">가장 헷갈린 근거 <small>다음 주에 더 연습</small></div>
+      <div style="padding:1.5mm 3mm;font-size:9pt"><span class="chk"></span>더 <span class="chk"></span>캔 <span class="chk"></span>이 <span class="chk"></span>지 <span class="chk"></span>추 <span class="chk"></span>격 <span class="chk"></span>깨</div>
+      <div class="lines" style="flex:1"><div></div></div>
+    </div>
+  </div>
 </section>
 
 <!-- ============ 일일 매매일지 ============ -->
