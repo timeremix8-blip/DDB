@@ -61,15 +61,15 @@
   .cal td { padding: 0.8mm 1mm; position: relative; }
   .cal .d { height: 6mm; width: 8mm; border-bottom: 1px solid #999; }
   .cal .codes { position: absolute; bottom: 1mm; left: 1mm; right: 1mm; display: flex; flex-wrap: wrap; gap: 0.6mm 1.4mm; font-size: 6.3pt; color: #555; }
-  .motto .big { font-size: 17pt; font-weight: 700; text-align: center; line-height: 1.45; padding: 3mm 0; border-top: 1px solid #111; border-bottom: 1px solid #111; }
-  .motto .mn { font-size: 20pt; font-weight: 700; text-align: center; letter-spacing: 2mm; padding: 1.5mm 0 1mm; }
+  .motto .big { font-size: 15pt; font-weight: 700; text-align: center; line-height: 1.4; padding: 1.5mm 0; border-top: 1px solid #111; border-bottom: 1px solid #111; }
+  .motto .mn { font-size: 18pt; font-weight: 700; text-align: center; letter-spacing: 2mm; padding: 0.5mm 0 0.3mm; }
   .motto .mt { font-size: 9.5pt; }
-  .motto .mt td { border: none; border-top: 1px dotted #bbb; padding: 1.3mm 2mm; vertical-align: middle; }
+  .motto .mt td { border: none; border-top: 1px dotted #bbb; padding: 0.7mm 2mm; vertical-align: middle; }
   .motto .k { width: 9mm; font-size: 13pt; font-weight: 700; text-align: center; }
   .motto .k2 { width: 22mm; font-weight: 700; }
-  .motto .rule { background: #f0f0f0; border-top: 1px solid #333; padding: 1.5mm 2mm; font-size: 9.5pt; text-align: center; }
-  .motto .lst { padding: 2mm 3mm; font-size: 9.5pt; line-height: 1.9; }
-  .motto .big2 { font-size: 12pt; padding: 1.8mm 4mm; border-bottom: 1px dotted #bbb; }
+  .motto .rule { background: #f0f0f0; border-top: 1px solid #333; padding: 1mm 2mm; font-size: 9.5pt; text-align: center; }
+  .motto .lst { padding: 1.2mm 3mm; font-size: 9.5pt; line-height: 1.7; }
+  .motto .big2 { font-size: 11pt; padding: 1.1mm 4mm; border-bottom: 1px dotted #bbb; }
   .motto .big2:last-child { border-bottom: none; }
   .motto .row > .sec { display: flex; flex-direction: column; }
   .motto .row > .sec > .rule { margin-top: auto; }
@@ -123,7 +123,13 @@
   </div>
 
   <div class="sec">
-    <div class="sec-h">⑤ 손절은 여유 있게 &nbsp;<small>15분봉 · 매수 기준 (매도는 반대)</small></div>
+    <div class="sec-h">⑤ 박스권은 매매하지 않는다 &nbsp;<small>쉬는 구간</small></div>
+    <div class="big2">매수·매도 <b>방향이 잘 드러나지 않는</b> 박스권 → 쉰다.</div>
+    <div class="big2"><b>볼린저 밴드가 좁혀진</b> 구간 → 쉰다. 방향은 밴드가 벌어지며 박스를 깬 뒤에 따라간다.</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">⑥ 손절은 여유 있게 &nbsp;<small>15분봉 · 매수 기준 (매도는 반대)</small></div>
     <div style="display:flex; align-items:center">
       <div style="flex:1.05; padding:1.5mm 3mm; font-size:9pt; line-height:1.75">
         <b>A</b> &nbsp;아래꼬리로 <b>지지받은 캔들</b><br>
@@ -157,7 +163,7 @@
   </div>
 
   <div class="sec" style="flex:1; display:flex; flex-direction:column">
-    <div class="sec-h">⑥ 내가 기억할 문구 <small>직접 적기</small></div>
+    <div class="sec-h">⑦ 내가 기억할 문구 <small>직접 적기</small></div>
     <div class="lines" style="flex:1"><div></div><div></div><div></div></div>
   </div>
 </section>
@@ -186,7 +192,7 @@
       <div class="sec-h">시장 상황</div>
       <table>
         <tr><td class="lbl">주요 종목 시가</td><td></td></tr>
-        <tr><td class="lbl">추세</td><td><span class="chk"></span>상승 &nbsp;<span class="chk"></span>하락 &nbsp;<span class="chk"></span>횡보</td></tr>
+        <tr><td class="lbl">추세</td><td><span class="chk"></span>상승 &nbsp;<span class="chk"></span>하락 &nbsp;<span class="chk"></span>횡보·박스권 <span class="hint">→ 쉼</span></td></tr>
         <tr><td class="lbl">변동성</td><td><span class="chk"></span>높음 &nbsp;<span class="chk"></span>보통 &nbsp;<span class="chk"></span>낮음</td></tr>
         <tr><td class="lbl">주요 일정/뉴스</td><td></td></tr>
       </table>
@@ -277,7 +283,7 @@
     <div class="meta"><span>20<span class="blank" style="min-width:8mm"></span>년 <span class="blank" style="min-width:8mm"></span>월 <span class="blank" style="min-width:8mm"></span>일 (<span class="blank" style="min-width:6mm"></span>)</span>
     <span><span class="chk"></span>서머타임 <span class="chk"></span>겨울</span></div>
   </div>
-  <div class="memo"><b>1시간봉 캔들 기준.</b> 각 장마다 7개 근거(더·캔·이·지·추·격·깨)를 체크하고 칸마다 <b>매수 · 매도 · 중립</b> 중 하나에 동그라미.<br><b>7개 중 같은 방향 3개 이상 → 매수 우위 / 매도 우위.</b> 둘 다 2개 이하면 관망. <br><b>3개 장마다 각각 작성.</b> <b>깨</b> = 각 장의 시작 1시간 캔들 (아시아 08:00 · 유럽 17:00 · 미국 23:30 캔들)<br><b>포지션 관리: 이익 나면 본절에 스탑 → 원금 지키기. 이익 중인 포지션은 일찍 팔지 않는다.</b></div>
+  <div class="memo"><b>1시간봉 캔들 기준.</b> 각 장마다 7개 근거(더·캔·이·지·추·격·깨)를 체크하고 칸마다 <b>매수 · 매도 · 중립</b> 중 하나에 동그라미.<br><b>7개 중 같은 방향 3개 이상 → 매수 우위 / 매도 우위.</b> 둘 다 2개 이하면 관망. <br><b>3개 장마다 각각 작성.</b> <b>깨</b> = 각 장의 시작 1시간 캔들 (아시아 08:00 · 유럽 17:00 · 미국 23:30 캔들)<br><b>박스권·볼린저 밴드 좁혀진 구간은 매매하지 않는다 (방향 불분명 → 쉼).</b><br><b>포지션 관리: 이익 나면 본절에 스탑 → 원금 지키기. 이익 중인 포지션은 일찍 팔지 않는다.</b></div>
   <div class="sec avoid">
     <div class="sec-h">오늘 피해야 하는 날인가? <small>하나라도 해당되면 <b>매매 금지</b> — 근거 체크하지 않음</small></div>
     <div class="avoid-grid"><div><span class="chk"></span><b>FOMC 회의</b> <span class="hint">연 8회 · 발표 새벽 03:00~04:00</span></div><div><span class="chk"></span><b>실업수당 청구건수</b> <span class="hint">매주 목 22:30</span></div><div><span class="chk"></span><b>비농업 고용(NFP)</b> <span class="hint">매월 첫째 금 22:30</span></div><div><span class="chk"></span><b>원유 재고(EIA)</b> <span class="hint">매주 수 → 목 00:30</span></div><div><span class="chk"></span><b>소비자물가(CPI)</b> <span class="hint">매월 10~15일경 22:30</span></div><div><span class="chk"></span><b>옵션 만기</b> <span class="hint">주식: 셋째 금 / BTC: 마지막 금 17:00</span></div></div>
@@ -294,7 +300,7 @@
 <tr><td class="it"><b class="key">깨</b><div><span class="no">7</span> 장 시작<br>1시간 캔들</div></td><td class="opt">고 <span class="blank" style="min-width:15mm"></span> 저 <span class="blank" style="min-width:15mm"></span><br><span class="chk"></span>고점 돌파 <span class="chk"></span>저점 이탈 <span class="chk"></span>안쪽<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td><td class="opt">고 <span class="blank" style="min-width:15mm"></span> 저 <span class="blank" style="min-width:15mm"></span><br><span class="chk"></span>고점 돌파 <span class="chk"></span>저점 이탈 <span class="chk"></span>안쪽<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td><td class="opt">고 <span class="blank" style="min-width:15mm"></span> 저 <span class="blank" style="min-width:15mm"></span><br><span class="chk"></span>고점 돌파 <span class="chk"></span>저점 이탈 <span class="chk"></span>안쪽<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td></tr>
 <tr><td class="it"><b class="key">형</b><div><span class="no">W/M</span> 패턴<br><span class="no">(참고 · 개수 제외)</span></div></td><td class="opt"><span class="chk"></span>W (쌍바닥) <span class="chk"></span>M (쌍봉)<br><span class="chk"></span>없음<div class="v">참고 &nbsp;매수 · 매도 · 중립</div></td><td class="opt"><span class="chk"></span>W (쌍바닥) <span class="chk"></span>M (쌍봉)<br><span class="chk"></span>없음<div class="v">참고 &nbsp;매수 · 매도 · 중립</div></td><td class="opt"><span class="chk"></span>W (쌍바닥) <span class="chk"></span>M (쌍봉)<br><span class="chk"></span>없음<div class="v">참고 &nbsp;매수 · 매도 · 중립</div></td></tr>
 <tr><td class="it lblrow">근거 개수<div class="no" style="font-weight:400;display:block">1~7번 판정 합계</div></td><td class="opt">매수 <span class="blank" style="min-width:8mm"></span>개 &nbsp; 매도 <span class="blank" style="min-width:8mm"></span>개 <span class="hint">/ 7</span></td><td class="opt">매수 <span class="blank" style="min-width:8mm"></span>개 &nbsp; 매도 <span class="blank" style="min-width:8mm"></span>개 <span class="hint">/ 7</span></td><td class="opt">매수 <span class="blank" style="min-width:8mm"></span>개 &nbsp; 매도 <span class="blank" style="min-width:8mm"></span>개 <span class="hint">/ 7</span></td></tr>
-<tr><td class="it lblrow">종합 판단</td><td class="opt"><span class="chk"></span><b>매수 우위</b> <span class="hint">매수 3개↑</span><br><span class="chk"></span><b>매도 우위</b> <span class="hint">매도 3개↑</span><br><span class="chk"></span>관망 <span class="hint">둘 다 2개 이하</span></td><td class="opt"><span class="chk"></span><b>매수 우위</b> <span class="hint">매수 3개↑</span><br><span class="chk"></span><b>매도 우위</b> <span class="hint">매도 3개↑</span><br><span class="chk"></span>관망 <span class="hint">둘 다 2개 이하</span></td><td class="opt"><span class="chk"></span><b>매수 우위</b> <span class="hint">매수 3개↑</span><br><span class="chk"></span><b>매도 우위</b> <span class="hint">매도 3개↑</span><br><span class="chk"></span>관망 <span class="hint">둘 다 2개 이하</span></td></tr>
+<tr><td class="it lblrow">종합 판단</td><td class="opt"><span class="chk"></span><b>매수 우위</b> <span class="hint">매수 3개↑</span><br><span class="chk"></span><b>매도 우위</b> <span class="hint">매도 3개↑</span><br><span class="chk"></span>관망 <span class="hint">둘 다 2개 이하</span><br><span class="chk"></span>박스권·볼린저 수축 <span class="hint">→ 관망</span></td><td class="opt"><span class="chk"></span><b>매수 우위</b> <span class="hint">매수 3개↑</span><br><span class="chk"></span><b>매도 우위</b> <span class="hint">매도 3개↑</span><br><span class="chk"></span>관망 <span class="hint">둘 다 2개 이하</span><br><span class="chk"></span>박스권·볼린저 수축 <span class="hint">→ 관망</span></td><td class="opt"><span class="chk"></span><b>매수 우위</b> <span class="hint">매수 3개↑</span><br><span class="chk"></span><b>매도 우위</b> <span class="hint">매도 3개↑</span><br><span class="chk"></span>관망 <span class="hint">둘 다 2개 이하</span><br><span class="chk"></span>박스권·볼린저 수축 <span class="hint">→ 관망</span></td></tr>
 <tr><td class="it lblrow">진입 / 손절<div class="no" style="font-weight:400;display:block">손절 = 15분봉 C 저가 밑</div></td><td class="opt"><span class="blank" style="min-width:18mm"></span> / <span class="blank" style="min-width:18mm"></span></td><td class="opt"><span class="blank" style="min-width:18mm"></span> / <span class="blank" style="min-width:18mm"></span></td><td class="opt"><span class="blank" style="min-width:18mm"></span> / <span class="blank" style="min-width:18mm"></span></td></tr>
 <tr><td class="it lblrow">목표 / 결과</td><td class="opt"><span class="blank" style="min-width:18mm"></span> / <span class="chk"></span>익 <span class="chk"></span>손 <span class="chk"></span>–</td><td class="opt"><span class="blank" style="min-width:18mm"></span> / <span class="chk"></span>익 <span class="chk"></span>손 <span class="chk"></span>–</td><td class="opt"><span class="blank" style="min-width:18mm"></span> / <span class="chk"></span>익 <span class="chk"></span>손 <span class="chk"></span>–</td></tr>
 <tr><td class="it lblrow">포지션 관리<div class="no" style="font-weight:400;display:block">이익 나면 본절 스탑</div></td><td class="opt">본절 스탑 <span class="chk"></span>이동 <span class="chk"></span>안 함 <span class="blank" style="min-width:10mm"></span><br>일찍 팔았나? <span class="chk"></span>아니오 <span class="chk"></span>예</td><td class="opt">본절 스탑 <span class="chk"></span>이동 <span class="chk"></span>안 함 <span class="blank" style="min-width:10mm"></span><br>일찍 팔았나? <span class="chk"></span>아니오 <span class="chk"></span>예</td><td class="opt">본절 스탑 <span class="chk"></span>이동 <span class="chk"></span>안 함 <span class="blank" style="min-width:10mm"></span><br>일찍 팔았나? <span class="chk"></span>아니오 <span class="chk"></span>예</td></tr>
