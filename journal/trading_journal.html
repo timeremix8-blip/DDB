@@ -61,9 +61,72 @@
   .cal td { padding: 0.8mm 1mm; position: relative; }
   .cal .d { height: 6mm; width: 8mm; border-bottom: 1px solid #999; }
   .cal .codes { position: absolute; bottom: 1mm; left: 1mm; right: 1mm; display: flex; flex-wrap: wrap; gap: 0.6mm 1.4mm; font-size: 6.3pt; color: #555; }
+  .motto .big { font-size: 17pt; font-weight: 700; text-align: center; line-height: 1.45; padding: 3mm 0; border-top: 1px solid #111; border-bottom: 1px solid #111; }
+  .motto .mn { font-size: 20pt; font-weight: 700; text-align: center; letter-spacing: 2mm; padding: 1.5mm 0 1mm; }
+  .motto .mt { font-size: 9.5pt; }
+  .motto .mt td { border: none; border-top: 1px dotted #bbb; padding: 1.3mm 2mm; vertical-align: middle; }
+  .motto .k { width: 9mm; font-size: 13pt; font-weight: 700; text-align: center; }
+  .motto .k2 { width: 22mm; font-weight: 700; }
+  .motto .rule { background: #f0f0f0; border-top: 1px solid #333; padding: 1.5mm 2mm; font-size: 9.5pt; text-align: center; }
+  .motto .lst { padding: 2mm 3mm; font-size: 9.5pt; line-height: 1.9; }
+  .motto .big2 { font-size: 12pt; padding: 1.8mm 4mm; border-bottom: 1px dotted #bbb; }
+  .motto .big2:last-child { border-bottom: none; }
+  .motto .row > .sec { display: flex; flex-direction: column; }
+  .motto .row > .sec > .rule { margin-top: auto; }
 </style>
 </head>
 <body>
+
+<!-- ============ 기억할 문구 ============ -->
+<section class="page motto">
+  <div class="title-row">
+    <h1>매매 원칙 · 기억할 문구</h1>
+    <div class="meta"><span>매일 매매 전에 소리 내어 읽기</span></div>
+  </div>
+
+  <div class="big">근거가 겹치는 자리만 들어간다.<br>쉬는 것도 매매다.</div>
+
+  <div class="sec">
+    <div class="sec-h">① 진입 근거 7가지 &nbsp;<small>1시간봉 기준</small></div>
+    <div class="mn">더 · 캔 · 이 · 지 · 추 · 격 · 깨</div>
+    <table class="mt">
+      <tr><td class="k">더</td><td>더블비(BOB) 캔들 있나?</td><td class="k">추</td><td>추세선 — 상승세인가, 하락세인가?</td></tr>
+      <tr><td class="k">캔</td><td>캔들 형태 — 도지인가?</td><td class="k">격</td><td>이격도 · 다이버전스 · 헤드앤숄더</td></tr>
+      <tr><td class="k">이</td><td>20 이평선 — 우상향인가, 우하향인가?</td><td class="k">깨</td><td>장 시작 1시간 캔들 고점·저점 깼나?</td></tr>
+      <tr><td class="k">지</td><td>가로 지지·저항 — 돌파 후 지지, 이탈 후 저항</td><td class="k">+</td><td>W(쌍바닥)인가, M(쌍봉)인가?</td></tr>
+    </table>
+    <div class="rule">7개 중 같은 방향 <b>3개 이상</b> → <b>매수 우위 / 매도 우위</b> &nbsp;·&nbsp; 2개 이하 → <b>관망</b></div>
+  </div>
+
+  <div class="row">
+    <div class="sec">
+      <div class="sec-h">② 3개 장마다 각각 체크</div>
+      <table class="mt">
+        <tr><td class="k2">아시아장</td><td><b>08:00</b> 시작</td></tr>
+        <tr><td class="k2">유럽장</td><td><b>17:00</b> 시작</td></tr>
+        <tr><td class="k2">미국장</td><td><b>23:30</b> 시작</td></tr>
+      </table>
+      <div class="rule">서머타임은 1시간 빠르게</div>
+    </div>
+    <div class="sec">
+      <div class="sec-h">③ 이런 날은 무조건 쉰다</div>
+      <div class="lst">FOMC 회의 날 · 실업수당 청구건수 발표<br>비농업 고용(NFP) 발표 · 원유 재고 발표<br>소비자물가(CPI) 발표 · 옵션 만기 앞둔 날</div>
+      <div class="rule">달력에 먼저 표시하고, 그날은 차트를 보지 않는다</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">④ 포지션 관리</div>
+    <div class="big2">이익이 나면 <b>본절에 스탑</b> — 원금을 지킨다.</div>
+    <div class="big2">이익 중인 포지션은 <b>빨리 팔지 않는다</b>.</div>
+    <div class="big2">손절가는 <b>들어가기 전에</b> 정하고, 정했으면 지킨다.</div>
+  </div>
+
+  <div class="sec" style="flex:1; display:flex; flex-direction:column">
+    <div class="sec-h">⑤ 내가 기억할 문구 <small>직접 적기</small></div>
+    <div class="lines" style="flex:1"><div></div><div></div><div></div><div></div><div></div></div>
+  </div>
+</section>
 
 <!-- ============ 일일 매매일지 ============ -->
 <section class="page">
