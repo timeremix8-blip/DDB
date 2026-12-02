@@ -107,12 +107,13 @@
     <div class="sec">
       <div class="sec-h">② 3개 장마다 각각 체크</div>
       <table class="mt">
-        <tr><td class="k2">아시아장</td><td><b>09:00</b> ~ 16:59:59</td></tr>
-        <tr><td class="k2">유럽장</td><td><b>16:00</b> ~ 22:29:59</td></tr>
-        <tr><td class="k2">미국장</td><td><b>23:30</b> ~ 다음 날 07:00</td></tr>
-        <tr><td class="k2" style="color:#555">휴장</td><td><b>07:00 ~ 08:00</b> → 매매 안 함</td></tr>
+        <tr><td class="k2"></td><td class="hint">겨울</td><td class="hint">서머타임 (−1시간)</td></tr>
+        <tr><td class="k2">아시아장</td><td><b>09:00</b> ~ 16:59:59</td><td>08:00 ~ 15:59:59</td></tr>
+        <tr><td class="k2">유럽장</td><td><b>16:00</b> ~ 22:29:59</td><td>15:00 ~ 21:29:59</td></tr>
+        <tr><td class="k2">미국장</td><td><b>23:30</b> ~ 07:00</td><td>22:30 ~ 06:00</td></tr>
+        <tr><td class="k2" style="color:#555">휴장</td><td><b>07:00 ~ 08:00</b></td><td>06:00 ~ 07:00</td></tr>
       </table>
-      <div class="rule">한국시간 · 깨 = 각 장 시작 1시간 캔들</div>
+      <div class="rule" style="font-size:8.5pt">서머타임: <b>3월 둘째 일요일 ~ 11월 첫째 일요일</b><br>2027년 3/14~11/7 · 2028년 3/12~11/5</div>
     </div>
     <div class="sec">
       <div class="sec-h">③ 이런 날은 무조건 쉰다</div>
@@ -169,10 +170,6 @@
     </div>
   </div>
 
-  <div class="sec" style="flex:1; display:flex; flex-direction:column">
-    <div class="sec-h">⑦ 내가 기억할 문구 <small>직접 적기</small></div>
-    <div class="lines" style="flex:1"><div></div><div></div><div></div></div>
-  </div>
 </section>
 
 <!-- ============ 일일 매매일지 ============ -->
@@ -290,14 +287,14 @@
     <div class="meta"><span>20<span class="blank" style="min-width:8mm"></span>년 <span class="blank" style="min-width:8mm"></span>월 <span class="blank" style="min-width:8mm"></span>일 (<span class="blank" style="min-width:6mm"></span>)</span>
     <span><span class="chk"></span>서머타임 <span class="chk"></span>겨울</span></div>
   </div>
-  <div class="memo"><b style="font-size:9.5pt">시장이 명확히 방향을 보여줄 때만 들어간다. 매수 우위 · 매도 우위를 확인하고 들어가고, 확인이 안 되면 들어가지 않는다.</b><br><b>1시간봉 캔들 기준. 장대 양봉·장대 음봉 = 마켓메이커의 방향.</b> 칸마다 <b>매수·매도·중립</b>에 동그라미.<br><b>7개 중 같은 방향 3개 이상 → 매수 우위 / 매도 우위.</b> 둘 다 2개 이하면 관망. <br><b>3개 장마다 각각 작성.</b> <b>깨</b> = 각 장의 시작 1시간 캔들 (아시아 09:00 · 유럽 16:00 · 미국 23:30) · <b>07:00~08:00 휴장</b><br><b>박스권·볼린저 밴드 좁혀진 구간은 매매하지 않는다 — 한 방향으로 출발할 때 반드시 크게 당한다.</b><br><b>포지션 관리: 이익 나면 본절에 스탑 → 원금 지키기. 이익 중인 포지션은 일찍 팔지 않는다.</b></div>
+  <div class="memo"><b style="font-size:9.5pt">시장이 명확히 방향을 보여줄 때만 들어간다. 매수 우위 · 매도 우위를 확인하고 들어가고, 확인이 안 되면 들어가지 않는다.</b><br><b>1시간봉 캔들 기준. 장대 양봉·장대 음봉 = 마켓메이커의 방향.</b> 칸마다 <b>매수·매도·중립</b>에 동그라미.<br><b>7개 중 같은 방향 3개 이상 → 매수 우위 / 매도 우위.</b> 둘 다 2개 이하면 관망. <br><b>3개 장마다 각각 작성.</b> <b>깨</b> = 각 장의 시작 1시간 캔들 (아시아 09:00 · 유럽 16:00 · 미국 23:30) · <b>07:00~08:00 휴장</b> · 서머타임 −1시간<br><b>박스권·볼린저 밴드 좁혀진 구간은 매매하지 않는다 — 한 방향으로 출발할 때 반드시 크게 당한다.</b><br><b>포지션 관리: 이익 나면 본절에 스탑 → 원금 지키기. 이익 중인 포지션은 일찍 팔지 않는다.</b></div>
   <div class="sec avoid">
     <div class="sec-h">오늘 피해야 하는 날인가? <small>하나라도 해당되면 <b>매매 금지</b> — 근거 체크하지 않음</small></div>
     <div class="avoid-grid"><div><span class="chk"></span><b>FOMC 회의</b> <span class="hint">연 8회 · 발표 새벽 03:00~04:00</span></div><div><span class="chk"></span><b>실업수당 청구건수</b> <span class="hint">매주 목 22:30</span></div><div><span class="chk"></span><b>비농업 고용(NFP)</b> <span class="hint">매월 첫째 금 22:30</span></div><div><span class="chk"></span><b>원유 재고(EIA)</b> <span class="hint">매주 수 → 목 00:30</span></div><div><span class="chk"></span><b>소비자물가(CPI)</b> <span class="hint">매월 10~15일경 22:30</span></div><div><span class="chk"></span><b>옵션 만기</b> <span class="hint">주식: 셋째 금 / BTC: 마지막 금 17:00</span></div></div>
     <div class="avoid-res">발표 시간 <span class="blank" style="min-width:22mm"></span> &nbsp;&nbsp; → &nbsp; <span class="chk"></span><b>해당 없음 · 매매 가능</b> &nbsp;&nbsp; <span class="chk"></span><b>해당 있음 · 오늘 매매 쉼</b></div>
   </div>
   <div class="sec">
-    <table class="ck"><tr><th style="width:34mm">근거</th><th>아시아장<div class="st"><b>09:00</b> ~ 16:59:59</div></th><th>유럽장<div class="st"><b>16:00</b> ~ 22:29:59</div></th><th>미국장<div class="st"><b>23:30</b> ~ 07:00</div></th></tr>
+    <table class="ck"><tr><th style="width:34mm">근거</th><th>아시아장<div class="st"><b>09:00</b> ~ 16:59:59<br><span class="sm">서머 08:00 ~ 15:59:59</span></div></th><th>유럽장<div class="st"><b>16:00</b> ~ 22:29:59<br><span class="sm">서머 15:00 ~ 21:29:59</span></div></th><th>미국장<div class="st"><b>23:30</b> ~ 07:00<br><span class="sm">서머 22:30 ~ 06:00</span></div></th></tr>
 <tr><td class="it"><b class="key">더</b><div><span class="no">1</span> 더블비(BOB) 캔들</div></td><td class="opt"><span class="chk"></span>있음 <span class="chk"></span>없음<br><span class="chk"></span>상승형 <span class="chk"></span>하락형<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td><td class="opt"><span class="chk"></span>있음 <span class="chk"></span>없음<br><span class="chk"></span>상승형 <span class="chk"></span>하락형<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td><td class="opt"><span class="chk"></span>있음 <span class="chk"></span>없음<br><span class="chk"></span>상승형 <span class="chk"></span>하락형<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td></tr>
 <tr><td class="it"><b class="key">캔</b><div><span class="no">2</span> 캔들 형태<br><span class="no">도지 · 장대봉(MM 방향)</span></div></td><td class="opt"><span class="chk"></span>도지 <span class="chk"></span><b>장대양봉</b> <span class="chk"></span><b>장대음봉</b><br>꼬리 <span class="chk"></span>위 <span class="chk"></span>아래<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td><td class="opt"><span class="chk"></span>도지 <span class="chk"></span><b>장대양봉</b> <span class="chk"></span><b>장대음봉</b><br>꼬리 <span class="chk"></span>위 <span class="chk"></span>아래<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td><td class="opt"><span class="chk"></span>도지 <span class="chk"></span><b>장대양봉</b> <span class="chk"></span><b>장대음봉</b><br>꼬리 <span class="chk"></span>위 <span class="chk"></span>아래<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td></tr>
 <tr><td class="it"><b class="key">이</b><div><span class="no">3</span> 20 이평선 방향</div></td><td class="opt"><span class="chk"></span>우상향 <span class="chk"></span>우하향<br>가격이 이평 <span class="chk"></span>위 <span class="chk"></span>아래<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td><td class="opt"><span class="chk"></span>우상향 <span class="chk"></span>우하향<br>가격이 이평 <span class="chk"></span>위 <span class="chk"></span>아래<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td><td class="opt"><span class="chk"></span>우상향 <span class="chk"></span>우하향<br>가격이 이평 <span class="chk"></span>위 <span class="chk"></span>아래<div class="v">판정 &nbsp;매수 · 매도 · 중립</div></td></tr>
