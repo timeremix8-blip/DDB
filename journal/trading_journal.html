@@ -103,6 +103,10 @@
   .hm .chk { width: 2.6mm; height: 2.6mm; margin-right: 0.5mm; }
   .hm tr td { height: 12.6mm; }
   .hm th { height: 8mm; }
+  .pgrid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr 1fr; gap: 2.6mm; }
+  .pc { display: flex; flex-direction: column; }
+  .pcf { font-size: 8pt; padding: 0.8mm 2mm; line-height: 1.7; }
+  .pc .chk { width: 2.6mm; height: 2.6mm; margin-right: 0.5mm; }
 </style>
 </head>
 <body>
@@ -306,6 +310,50 @@
   <div class="row">
     <div class="sec"><div class="sec-h">찾은 개수 / 맞은 개수</div><div style="padding:2mm 3mm;font-size:9pt">찾음 <span class="blank" style="min-width:10mm"></span>개 · 망치형 맞음 <span class="blank" style="min-width:10mm"></span>개 · 그 뒤 반등 <span class="blank" style="min-width:10mm"></span>개</div></div>
   </div>
+</section>
+
+<!-- ============ 돌파 더블비 박스 연습 ============ -->
+<section class="page">
+  <div class="title-row">
+    <h1>돌파 더블비 · 고가·저가 박스 치기 연습</h1>
+    <div class="meta"><span>볼린저밴드를 뚫은 캔들</span></div>
+  </div>
+  <div class="sec">
+    <div class="sec-h">방법 <small>돌파 캔들의 고가와 저가에 가로선을 긋고, 오른쪽으로 길게 박스를 친다</small></div>
+    <div style="padding:1.5mm 6mm 1mm"><svg viewBox="0 0 620 210" style="width:100%;height:auto;display:block" font-family="Noto Sans KR" font-size="13">
+  <rect x="250" y="86" width="350" height="70" fill="#000" fill-opacity="0.08"/>
+  <line x1="240" y1="86" x2="600" y2="86" stroke="#111" stroke-width="1.6" stroke-dasharray="6 3"/>
+  <line x1="240" y1="156" x2="600" y2="156" stroke="#111" stroke-width="1.6" stroke-dasharray="6 3"/>
+  <polyline points="20,122.0 30,122.0 40,122.0 50,122.0 60,122.0 70,122.0 80,122.0 90,122.0 100,122.0 110,122.0 120,122.0 130,122.0 140,122.0 150,122.0 160,122.0 170,122.0 180,122.0 190,122.0 200,122.0 210,122.0 220,122.0 230,122.0 240,120.8 250,119.6 260,115.2 270,110.8 280,106.4 290,102.0 300,97.6 310,93.2 320,88.8 330,84.4 340,80.0 350,75.6 360,71.2 370,66.8 380,62.4 390,58.0 400,53.6 410,49.2 420,44.8 430,40.4 440,36.0 450,31.6 460,27.2 470,22.8 480,18.4 490,14.0 500,9.6 510,5.2 520,0.8 530,-3.6 540,-8.0 550,-12.4 560,-16.8 570,-21.2 580,-25.6 590,-30.0 600,-34.4" fill="none" stroke="#888" stroke-width="1.3"/>
+  <polyline points="20,178.0 30,178.0 40,178.0 50,178.0 60,178.0 70,178.0 80,178.0 90,178.0 100,178.0 110,178.0 120,178.0 130,178.0 140,178.0 150,178.0 160,178.0 170,178.0 180,178.0 190,178.0 200,178.0 210,178.0 220,178.0 230,178.0 240,179.2 250,180.4 260,178.4 270,176.4 280,174.4 290,172.4 300,170.4 310,168.4 320,166.4 330,164.4 340,162.4 350,160.4 360,158.4 370,156.4 380,154.4 390,152.4 400,150.4 410,148.4 420,146.4 430,144.4 440,142.4 450,140.4 460,138.4 470,136.4 480,134.4 490,132.4 500,130.4 510,128.4 520,126.4 530,124.4 540,122.4 550,120.4 560,118.4 570,116.4 580,114.4 590,112.4 600,110.4" fill="none" stroke="#888" stroke-width="1.3"/>
+  <line x1="35" y1="148.26047319464885" x2="35" y2="162.53983683440862" stroke="#111" stroke-width="1.2"/><rect x="28" y="153.44124745691164" width="14" height="3.3287882423887822" fill="#111" stroke="#111" stroke-width="1.2"/><line x1="51" y1="154.6011391795836" x2="51" y2="165.68759052414413" stroke="#111" stroke-width="1.2"/><rect x="44" y="156.71716009271807" width="14" height="5.107939813913617" fill="#111" stroke="#111" stroke-width="1.2"/><line x1="67" y1="148.56768552083136" x2="67" y2="164.86681193456536" stroke="#111" stroke-width="1.2"/><rect x="60" y="154.17128748783387" width="14" height="8.242700588118907" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="83" y1="138.72899587641152" x2="83" y2="153.42969808961297" stroke="#111" stroke-width="1.2"/><rect x="76" y="142.90403931335524" width="14" height="6.229894024545331" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="99" y1="133.24926784444483" x2="99" y2="147.73381590022197" stroke="#111" stroke-width="1.2"/><rect x="92" y="136.36719730848927" width="14" height="5.701237104498489" fill="#111" stroke="#111" stroke-width="1.2"/><line x1="115" y1="135.28032998030025" x2="115" y2="159.9953823192116" stroke="#111" stroke-width="1.2"/><rect x="108" y="140.46891794602507" width="14" height="16.97139469959089" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="131" y1="137.5404790625974" x2="131" y2="158.77428955194839" stroke="#111" stroke-width="1.2"/><rect x="124" y="139.54757851140755" width="14" height="13.741092061643712" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="147" y1="135.9350942745596" x2="147" y2="147.52310380003973" stroke="#111" stroke-width="1.2"/><rect x="140" y="141.8647787098633" width="14" height="1.5" fill="#111" stroke="#111" stroke-width="1.2"/><line x1="163" y1="139.9436508214307" x2="163" y2="167.63270559960472" stroke="#111" stroke-width="1.2"/><rect x="156" y="144.10054469691394" width="14" height="18.820838993688398" fill="#111" stroke="#111" stroke-width="1.2"/><line x1="179" y1="136.97125864251856" x2="179" y2="168.21358527973277" stroke="#111" stroke-width="1.2"/><rect x="172" y="141.7338264069462" width="14" height="20.613501623517777" fill="#111" stroke="#111" stroke-width="1.2"/><line x1="195" y1="140.92132940101877" x2="195" y2="163.6885912006604" stroke="#111" stroke-width="1.2"/><rect x="188" y="144.3660891399083" width="14" height="16.65867783223311" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="211" y1="134.61847557144108" x2="211" y2="144.49209345676974" stroke="#111" stroke-width="1.2"/><rect x="204" y="137.82391197451892" width="14" height="2.2557414926201886" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="227" y1="132.7431398959705" x2="227" y2="158.22199071374789" stroke="#111" stroke-width="1.2"/><rect x="220" y="136.09472734248197" width="14" height="18.887431644853393" fill="#111" stroke="#111" stroke-width="1.2"/><line x1="250" y1="86" x2="250" y2="156" stroke="#111" stroke-width="2.2"/><rect x="240" y="95" width="20" height="55" fill="#fff" stroke="#111" stroke-width="2.2"/><line x1="282" y1="92" x2="282" y2="118" stroke="#111" stroke-width="1.2"/><rect x="275" y="100" width="14" height="12" fill="#111" stroke="#111" stroke-width="1.2"/><line x1="312" y1="104" x2="312" y2="128" stroke="#111" stroke-width="1.2"/><rect x="305" y="112" width="14" height="8" fill="#111" stroke="#111" stroke-width="1.2"/><line x1="342" y1="100" x2="342" y2="124" stroke="#111" stroke-width="1.2"/><rect x="335" y="108" width="14" height="12" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="372" y1="84" x2="372" y2="114" stroke="#111" stroke-width="1.2"/><rect x="365" y="90" width="14" height="18" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="402" y1="70" x2="402" y2="96" stroke="#111" stroke-width="1.2"/><rect x="395" y="76" width="14" height="14" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="432" y1="60" x2="432" y2="82" stroke="#111" stroke-width="1.2"/><rect x="425" y="66" width="14" height="10" fill="#fff" stroke="#111" stroke-width="1.2"/><line x1="462" y1="50" x2="462" y2="72" stroke="#111" stroke-width="1.2"/><rect x="455" y="58" width="14" height="8" fill="#fff" stroke="#111" stroke-width="1.2"/>
+  <text x="600" y="80" text-anchor="end" font-weight="700">돌파 더블비 고가</text>
+  <text x="600" y="172" text-anchor="end" font-weight="700">돌파 더블비 저가</text>
+  <text x="250" y="200" text-anchor="middle">↑ 볼린저 상단을 뚫은 캔들</text>
+  <text x="545" y="126" text-anchor="middle" font-weight="700" fill="#333">박스</text>
+  <text x="30" y="24" fill="#555">볼린저 상단 · 하단 (회색 선)</text>
+</svg></div>
+    <div class="rule" style="background:#f0f0f0;border-top:1px solid #333;padding:1mm 2mm;font-size:9pt;text-align:center">① 볼린저밴드를 뚫은 캔들(돌파 더블비) 찾기 → ② 그 캔들의 <b>고가</b>·<b>저가</b>에 선 긋기 → ③ 오른쪽으로 <b>박스</b> 치기 → ④ 그 뒤 박스에서 어떻게 반응하는지 보기</div>
+  </div>
+  <div class="pgrid"><div class="sec pc"><div class="sec-h">연습 <small><span class="chk"></span>1H <span class="chk"></span>15분</small></div>
+  <div class="pcf">종목 <span class="blank" style="min-width:14mm"></span> 날짜 <span class="blank" style="min-width:16mm"></span><br>돌파 <span class="chk"></span>상단 <span class="chk"></span>하단 &nbsp;고가 <span class="blank" style="min-width:12mm"></span> 저가 <span class="blank" style="min-width:12mm"></span></div>
+  <div class="grid" style="flex:1"></div>
+  <div class="pcf" style="border-top:1px solid #333">그 뒤 박스에서 <span class="chk"></span>지지 <span class="chk"></span>저항 <span class="chk"></span>반응 없음</div></div><div class="sec pc"><div class="sec-h">연습 <small><span class="chk"></span>1H <span class="chk"></span>15분</small></div>
+  <div class="pcf">종목 <span class="blank" style="min-width:14mm"></span> 날짜 <span class="blank" style="min-width:16mm"></span><br>돌파 <span class="chk"></span>상단 <span class="chk"></span>하단 &nbsp;고가 <span class="blank" style="min-width:12mm"></span> 저가 <span class="blank" style="min-width:12mm"></span></div>
+  <div class="grid" style="flex:1"></div>
+  <div class="pcf" style="border-top:1px solid #333">그 뒤 박스에서 <span class="chk"></span>지지 <span class="chk"></span>저항 <span class="chk"></span>반응 없음</div></div><div class="sec pc"><div class="sec-h">연습 <small><span class="chk"></span>1H <span class="chk"></span>15분</small></div>
+  <div class="pcf">종목 <span class="blank" style="min-width:14mm"></span> 날짜 <span class="blank" style="min-width:16mm"></span><br>돌파 <span class="chk"></span>상단 <span class="chk"></span>하단 &nbsp;고가 <span class="blank" style="min-width:12mm"></span> 저가 <span class="blank" style="min-width:12mm"></span></div>
+  <div class="grid" style="flex:1"></div>
+  <div class="pcf" style="border-top:1px solid #333">그 뒤 박스에서 <span class="chk"></span>지지 <span class="chk"></span>저항 <span class="chk"></span>반응 없음</div></div><div class="sec pc"><div class="sec-h">연습 <small><span class="chk"></span>1H <span class="chk"></span>15분</small></div>
+  <div class="pcf">종목 <span class="blank" style="min-width:14mm"></span> 날짜 <span class="blank" style="min-width:16mm"></span><br>돌파 <span class="chk"></span>상단 <span class="chk"></span>하단 &nbsp;고가 <span class="blank" style="min-width:12mm"></span> 저가 <span class="blank" style="min-width:12mm"></span></div>
+  <div class="grid" style="flex:1"></div>
+  <div class="pcf" style="border-top:1px solid #333">그 뒤 박스에서 <span class="chk"></span>지지 <span class="chk"></span>저항 <span class="chk"></span>반응 없음</div></div><div class="sec pc"><div class="sec-h">연습 <small><span class="chk"></span>1H <span class="chk"></span>15분</small></div>
+  <div class="pcf">종목 <span class="blank" style="min-width:14mm"></span> 날짜 <span class="blank" style="min-width:16mm"></span><br>돌파 <span class="chk"></span>상단 <span class="chk"></span>하단 &nbsp;고가 <span class="blank" style="min-width:12mm"></span> 저가 <span class="blank" style="min-width:12mm"></span></div>
+  <div class="grid" style="flex:1"></div>
+  <div class="pcf" style="border-top:1px solid #333">그 뒤 박스에서 <span class="chk"></span>지지 <span class="chk"></span>저항 <span class="chk"></span>반응 없음</div></div><div class="sec pc"><div class="sec-h">연습 <small><span class="chk"></span>1H <span class="chk"></span>15분</small></div>
+  <div class="pcf">종목 <span class="blank" style="min-width:14mm"></span> 날짜 <span class="blank" style="min-width:16mm"></span><br>돌파 <span class="chk"></span>상단 <span class="chk"></span>하단 &nbsp;고가 <span class="blank" style="min-width:12mm"></span> 저가 <span class="blank" style="min-width:12mm"></span></div>
+  <div class="grid" style="flex:1"></div>
+  <div class="pcf" style="border-top:1px solid #333">그 뒤 박스에서 <span class="chk"></span>지지 <span class="chk"></span>저항 <span class="chk"></span>반응 없음</div></div></div>
 </section>
 
 <!-- ============ 일일 매매일지 ============ -->
