@@ -116,6 +116,10 @@
   .dr .ss { color: #444; }
   .dr .jd { text-align: center; color: #555; font-size: 7.2pt; }
   .dr tr.dstart td { border-top: 1.6px solid #111; }
+  .sk td { height: 10.2mm; }
+  .sk .sy { font-size: 8.3pt; background: #fafafa; }
+  .sk .grp { background: #111; color: #fff; font-weight: 700; font-size: 8.5pt; padding: 0.6mm 2mm; height: auto; }
+  .sk .grp .chk { border-color: #fff; }
 </style>
 </head>
 <body>
@@ -621,6 +625,48 @@
       <div class="sec-h">메모</div>
       <div class="lines" style="flex:1"><div></div><div></div><div></div><div></div></div>
     </div>
+  </div>
+</section>
+
+<!-- ============ 종목별 7가지 체크 ============ -->
+<section class="page">
+  <div class="title-row">
+    <h1>종목별 7가지 체크</h1>
+    <div class="meta"><span>20<span class="blank" style="min-width:8mm"></span>년 <span class="blank" style="min-width:8mm"></span>월 <span class="blank" style="min-width:8mm"></span>일 (<span class="blank" style="min-width:6mm"></span>)</span></div>
+  </div>
+  <div class="memo" style="font-size:8.3pt">장마다 6종목을 같은 순서로 체크한다. 칸마다 <b>매 · 도 · –</b> 동그라미 → 같은 방향 <b>3개 이상</b>이면 우위. 볼린저 닿기 전(더 = –)이면 그 종목은 대기. 1시간봉 기준.</div>
+  <div class="sec">
+    <table class="ck dr sk"><tr><th rowspan="2" style="width:19mm">종목</th><th class="kh"><div class="kk">더</div></th><th class="kh"><div class="kk">캔</div></th><th class="kh"><div class="kk">이</div></th><th class="kh"><div class="kk">지</div></th><th class="kh"><div class="kk">추</div></th><th class="kh"><div class="kk">격</div></th><th class="kh"><div class="kk">깨</div></th><th colspan="2" style="width:15mm">개수</th><th rowspan="2" style="width:23mm">판단</th><th rowspan="2" style="width:13mm">손절<br>기준</th></tr><tr><th class="ks">볼린저</th><th class="ks">1H 장대봉</th><th class="ks">20선</th><th class="ks">매물대</th><th class="ks">20·120</th><th class="ks">다이버</th><th class="ks">시작봉</th><th class="ks">매수</th><th class="ks">매도</th></tr>
+<tr class="g"><td colspan="12" class="grp">아시아장 &nbsp;<span style="font-weight:400">매매 11:00~12:00</span> &nbsp;&nbsp;<span class="chk"></span>피할 이벤트 있음 → 쉼</td></tr>
+<tr><td class="sy"><b>나스닥</b> <span class="hint">NQ</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>100p</b></td></tr>
+<tr><td class="sy"><b>골드</b> <span class="hint">GC</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>10p</b></td></tr>
+<tr><td class="sy"><b>오일</b> <span class="hint">CL</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>1p</b></td></tr>
+<tr><td class="sy"><b>유로달러</b> <span class="hint">6E</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>0.001</b></td></tr>
+<tr><td class="sy"><b>달러엔</b> <span class="hint">6J</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b></b></td></tr>
+<tr><td class="sy"><b>비트코인</b> <span class="hint">BTC</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b></b></td></tr>
+<tr class="g"><td colspan="12" class="grp">유럽장 &nbsp;<span style="font-weight:400">매매 18:00~19:00</span> &nbsp;&nbsp;<span class="chk"></span>피할 이벤트 있음 → 쉼</td></tr>
+<tr><td class="sy"><b>나스닥</b> <span class="hint">NQ</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>100p</b></td></tr>
+<tr><td class="sy"><b>골드</b> <span class="hint">GC</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>10p</b></td></tr>
+<tr><td class="sy"><b>오일</b> <span class="hint">CL</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>1p</b></td></tr>
+<tr><td class="sy"><b>유로달러</b> <span class="hint">6E</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>0.001</b></td></tr>
+<tr><td class="sy"><b>달러엔</b> <span class="hint">6J</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b></b></td></tr>
+<tr><td class="sy"><b>비트코인</b> <span class="hint">BTC</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b></b></td></tr>
+<tr class="g"><td colspan="12" class="grp">미국장 &nbsp;<span style="font-weight:400">매매 01:30~02:30</span> &nbsp;&nbsp;<span class="chk"></span>피할 이벤트 있음 → 쉼</td></tr>
+<tr><td class="sy"><b>나스닥</b> <span class="hint">NQ</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>100p</b></td></tr>
+<tr><td class="sy"><b>골드</b> <span class="hint">GC</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>10p</b></td></tr>
+<tr><td class="sy"><b>오일</b> <span class="hint">CL</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>1p</b></td></tr>
+<tr><td class="sy"><b>유로달러</b> <span class="hint">6E</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b>0.001</b></td></tr>
+<tr><td class="sy"><b>달러엔</b> <span class="hint">6J</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b></b></td></tr>
+<tr><td class="sy"><b>비트코인</b> <span class="hint">BTC</span></td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td class="mk">매 도 –</td><td></td><td></td><td class="jd">매수 · 매도 · 관망</td><td class="center"><b></b></td></tr>
+    </table>
+  </div>
+  <div class="sec" style="flex:1">
+    <div class="sec-h">오늘 고른 종목 <small>장마다 1번 · 방향이 가장 명확한 종목</small></div>
+    <table class="num">
+      <tr><td class="lbl">아시아장</td><td></td><td style="width:40mm"><span class="chk"></span>매수 <span class="chk"></span>매도 <span class="chk"></span>쉼</td></tr>
+      <tr><td class="lbl">유럽장</td><td></td><td><span class="chk"></span>매수 <span class="chk"></span>매도 <span class="chk"></span>쉼</td></tr>
+      <tr><td class="lbl">미국장</td><td></td><td><span class="chk"></span>매수 <span class="chk"></span>매도 <span class="chk"></span>쉼</td></tr>
+    </table>
   </div>
 </section>
 
