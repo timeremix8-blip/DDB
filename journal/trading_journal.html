@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>매매일지 양식</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 10mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Noto Sans KR', sans-serif; color: #111; font-size: 9pt; background: #fff; }
+  .page { width: 190mm; height: 276mm; page-break-after: always; display: flex; flex-direction: column; gap: 2.6mm; overflow: hidden; }
+  .page:last-child { page-break-after: auto; }
+  h1 { font-size: 16pt; margin: 0; letter-spacing: 1px; }
+  .title-row { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #111; padding-bottom: 1.5mm; }
+  .title-row .meta { font-size: 9pt; display: flex; gap: 5mm; }
+  .blank { display: inline-block; border-bottom: 1px solid #555; min-width: 14mm; }
+  .sec { border: 1px solid #333; }
+  .sec-h { background: #e6e6e6; font-weight: 700; padding: 0.8mm 2mm; border-bottom: 1px solid #333; font-size: 9pt; display: flex; justify-content: space-between; }
+  .sec-h small { font-weight: 400; color: #444; }
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  td, th { border: 1px solid #777; padding: 0.6mm 1.2mm; vertical-align: top; }
+  th { background: #f3f3f3; font-weight: 500; font-size: 8pt; text-align: center; vertical-align: middle; }
+  .lbl { background: #f3f3f3; font-weight: 500; font-size: 8pt; width: 22mm; vertical-align: middle; }
+  .sec > table td:first-child, .sec > table th:first-child { border-left: none; }
+  .sec > table td:last-child, .sec > table th:last-child { border-right: none; }
+  .sec > table tr:last-child td { border-bottom: none; }
+  .sec > table tr:first-child td, .sec > table tr:first-child th { border-top: none; }
+  .row { display: flex; gap: 2.6mm; }
+  .row > * { flex: 1; }
+  .lines { padding: 0 2mm; }
+  .lines div { height: 6.5mm; border-bottom: 1px dotted #999; font-size: 8pt; color: #333; padding-top: 1.2mm; }
+  .lines[style*="flex"] { display: flex; flex-direction: column; }
+  .lines[style*="flex"] div { flex: 1; height: auto; min-height: 6.5mm; }
+  .lines div:last-child { border-bottom: none; }
+  .chk { display: inline-block; width: 3mm; height: 3mm; border: 1px solid #333; vertical-align: -0.4mm; margin-right: 1mm; }
+  .checks { padding: 1.2mm 2mm; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2mm 3mm; font-size: 8.3pt; }
+  .scale { letter-spacing: 1.6mm; font-size: 8pt; }
+  .trades td { height: 8.2mm; }
+  .trades th { height: 9mm; line-height: 1.15; }
+  .grid { background-image: linear-gradient(#ddd 1px, transparent 1px), linear-gradient(90deg, #ddd 1px, transparent 1px); background-size: 5mm 5mm; }
+  .hint { font-size: 7pt; color: #666; }
+  .center { text-align: center; }
+  .num td { height: 7mm; }
+</style>
+</head>
+<body>
+
+<!-- ============ 1페이지: 일일 매매일지 ============ -->
+<section class="page">
+  <div class="title-row">
+    <h1>일일 매매일지</h1>
+    <div class="meta">
+      <span>20<span class="blank" style="min-width:8mm"></span>년 <span class="blank" style="min-width:8mm"></span>월 <span class="blank" style="min-width:8mm"></span>일 (<span class="blank" style="min-width:6mm"></span>)</span>
+      <span>No. <span class="blank"></span></span>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="sec">
+      <div class="sec-h">계좌 현황</div>
+      <table>
+        <tr><td class="lbl">시작 잔고</td><td></td></tr>
+        <tr><td class="lbl">종료 잔고</td><td></td></tr>
+        <tr><td class="lbl">일 손익 / %</td><td style="text-align:right">/ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;%</td></tr>
+        <tr><td class="lbl">일 손실 한도</td><td></td></tr>
+      </table>
+    </div>
+    <div class="sec">
+      <div class="sec-h">시장 상황</div>
+      <table>
+        <tr><td class="lbl">주요 종목 시가</td><td></td></tr>
+        <tr><td class="lbl">추세</td><td><span class="chk"></span>상승 &nbsp;<span class="chk"></span>하락 &nbsp;<span class="chk"></span>횡보</td></tr>
+        <tr><td class="lbl">변동성</td><td><span class="chk"></span>높음 &nbsp;<span class="chk"></span>보통 &nbsp;<span class="chk"></span>낮음</td></tr>
+        <tr><td class="lbl">주요 일정/뉴스</td><td></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="sec">
+      <div class="sec-h">오늘의 매매 계획</div>
+      <div class="lines">
+        <div>관심 종목:</div><div>지지 / 저항:</div><div>진입 시나리오:</div><div>하지 않을 것:</div>
+      </div>
+    </div>
+    <div class="sec" style="flex:0.8">
+      <div class="sec-h">장 시작 전 컨디션</div>
+      <div class="checks" style="grid-template-columns:1fr">
+        <div>수면 / 컨디션 &nbsp;<span class="scale">① ② ③ ④ ⑤</span></div>
+        <div>집중도 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="scale">① ② ③ ④ ⑤</span></div>
+        <div>감정 상태 <span class="chk"></span>평온 <span class="chk"></span>불안 <span class="chk"></span>조급 <span class="chk"></span>자신감</div>
+        <div><span class="chk"></span>어제 복기를 읽었다</div>
+        <div><span class="chk"></span>손절가를 미리 정했다</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">매매 기록 <small>손익비(R) = 손익 ÷ (진입가 − 손절가) × 수량</small></div>
+    <table class="trades">
+      <colgroup>
+        <col style="width:6mm"><col style="width:13mm"><col style="width:20mm"><col style="width:11mm">
+        <col style="width:17mm"><col style="width:14mm"><col style="width:16mm"><col style="width:16mm">
+        <col style="width:13mm"><col style="width:17mm"><col style="width:10mm"><col>
+      </colgroup>
+      <tr><th>#</th><th>시간</th><th>종목</th><th>매수<br>매도</th><th>진입가</th><th>수량</th><th>손절가</th><th>청산가</th><th>청산<br>시간</th><th>손익</th><th>R</th><th>진입 근거 / 메모</th></tr>
+      <tr><td class="center">1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="center">2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="center">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="center">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="center">5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="center">6</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="center">7</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="center">8</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="center">9</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td class="center">10</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="row">
+    <div class="sec">
+      <div class="sec-h">일일 결산</div>
+      <table>
+        <tr><td class="lbl">총 거래 수</td><td></td><td class="lbl">승 / 패</td><td class="center">/</td></tr>
+        <tr><td class="lbl">총 수익</td><td></td><td class="lbl">총 손실</td><td></td></tr>
+        <tr><td class="lbl">수수료</td><td></td><td class="lbl">순손익</td><td></td></tr>
+        <tr><td class="lbl">승률</td><td style="text-align:right">%</td><td class="lbl">합계 R</td><td></td></tr>
+      </table>
+    </div>
+    <div class="sec">
+      <div class="sec-h">원칙 준수 체크</div>
+      <div class="checks">
+        <div><span class="chk"></span>계획한 종목만 매매</div>
+        <div><span class="chk"></span>손절가 지킴</div>
+        <div><span class="chk"></span>정해진 비중 지킴</div>
+        <div><span class="chk"></span>뇌동매매 없음</div>
+        <div><span class="chk"></span>복수매매 없음</div>
+        <div><span class="chk"></span>일 손실한도 준수</div>
+        <div><span class="chk"></span>익절 원칙 지킴</div>
+        <div><span class="chk"></span>과매매 없음</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" style="flex:1; display:flex; flex-direction:column">
+    <div class="sec-h">복기 <small>오늘 점수 &nbsp;<span class="scale">① ② ③ ④ ⑤</span></small></div>
+    <div class="lines" style="flex:1">
+      <div>잘한 점:</div><div></div><div>잘못한 점:</div><div></div><div>배운 점 / 내일 할 일:</div><div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2페이지: 개별 매매 상세 기록 ============ -->
+<section class="page">
+  <div class="title-row">
+    <h1>개별 매매 상세 기록</h1>
+    <div class="meta"><span>주요 매매·큰 손실·실수한 매매는 따로 자세히 기록</span></div>
+  </div>
+  <!-- 카드 ×2 -->
+  <div class="sec" style="flex:1; display:flex; flex-direction:column">
+    <div class="sec-h">매매 #<span class="blank" style="min-width:8mm"></span> <small>20&nbsp;&nbsp;&nbsp;. &nbsp;&nbsp;&nbsp;. &nbsp;&nbsp;&nbsp;. &nbsp;&nbsp;&nbsp;:</small></div>
+    <table>
+      <tr><td class="lbl">종목</td><td></td><td class="lbl">방향</td><td><span class="chk"></span>매수(롱) <span class="chk"></span>매도(숏)</td><td class="lbl">시간봉</td><td></td></tr>
+      <tr><td class="lbl">진입가</td><td></td><td class="lbl">손절가</td><td></td><td class="lbl">목표가</td><td></td></tr>
+      <tr><td class="lbl">수량 / 금액</td><td></td><td class="lbl">청산가</td><td></td><td class="lbl">손익 / R</td><td class="center">/</td></tr>
+      <tr><td class="lbl">전략 / 셋업</td><td colspan="3"></td><td class="lbl">결과</td><td><span class="chk"></span>익절 <span class="chk"></span>손절 <span class="chk"></span>본전</td></tr>
+    </table>
+    <div style="display:flex; flex:1; border-top:1px solid #333">
+      <div class="grid" style="flex:1.1; border-right:1px solid #333; position:relative">
+        <span class="hint" style="position:absolute; top:1mm; left:1.5mm; background:#fff; padding:0 1mm">차트 스케치 (진입·손절·청산 위치 표시)</span>
+      </div>
+      <div class="lines" style="flex:1">
+        <div>진입 근거:</div><div></div><div>청산 이유:</div><div></div><div>매매 중 감정:</div><div>계획대로 했나? <span class="chk"></span>예 <span class="chk"></span>아니오</div><div>교훈:</div><div></div>
+      </div>
+    </div>
+  </div>
+  <div class="sec" style="flex:1; display:flex; flex-direction:column">
+    <div class="sec-h">매매 #<span class="blank" style="min-width:8mm"></span> <small>20&nbsp;&nbsp;&nbsp;. &nbsp;&nbsp;&nbsp;. &nbsp;&nbsp;&nbsp;. &nbsp;&nbsp;&nbsp;:</small></div>
+    <table>
+      <tr><td class="lbl">종목</td><td></td><td class="lbl">방향</td><td><span class="chk"></span>매수(롱) <span class="chk"></span>매도(숏)</td><td class="lbl">시간봉</td><td></td></tr>
+      <tr><td class="lbl">진입가</td><td></td><td class="lbl">손절가</td><td></td><td class="lbl">목표가</td><td></td></tr>
+      <tr><td class="lbl">수량 / 금액</td><td></td><td class="lbl">청산가</td><td></td><td class="lbl">손익 / R</td><td class="center">/</td></tr>
+      <tr><td class="lbl">전략 / 셋업</td><td colspan="3"></td><td class="lbl">결과</td><td><span class="chk"></span>익절 <span class="chk"></span>손절 <span class="chk"></span>본전</td></tr>
+    </table>
+    <div style="display:flex; flex:1; border-top:1px solid #333">
+      <div class="grid" style="flex:1.1; border-right:1px solid #333; position:relative">
+        <span class="hint" style="position:absolute; top:1mm; left:1.5mm; background:#fff; padding:0 1mm">차트 스케치 (진입·손절·청산 위치 표시)</span>
+      </div>
+      <div class="lines" style="flex:1">
+        <div>진입 근거:</div><div></div><div>청산 이유:</div><div></div><div>매매 중 감정:</div><div>계획대로 했나? <span class="chk"></span>예 <span class="chk"></span>아니오</div><div>교훈:</div><div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3페이지: 주간 결산 ============ -->
+<section class="page">
+  <div class="title-row">
+    <h1>주간 결산</h1>
+    <div class="meta"><span>20<span class="blank" style="min-width:8mm"></span>년 <span class="blank" style="min-width:8mm"></span>월 <span class="blank" style="min-width:8mm"></span>주차 &nbsp;( &nbsp;&nbsp;&nbsp;&nbsp;/&nbsp;&nbsp;&nbsp;&nbsp; ~ &nbsp;&nbsp;&nbsp;&nbsp;/&nbsp;&nbsp;&nbsp;&nbsp; )</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">요일별 성과</div>
+    <table class="num">
+      <tr><th style="width:16mm">요일</th><th>거래 수</th><th>승</th><th>패</th><th>순손익</th><th>합계 R</th><th>원칙 준수</th><th style="width:60mm">한 줄 메모</th></tr>
+      <tr><th>월</th><td></td><td></td><td></td><td></td><td></td><td class="center">○ △ ×</td><td></td></tr>
+      <tr><th>화</th><td></td><td></td><td></td><td></td><td></td><td class="center">○ △ ×</td><td></td></tr>
+      <tr><th>수</th><td></td><td></td><td></td><td></td><td></td><td class="center">○ △ ×</td><td></td></tr>
+      <tr><th>목</th><td></td><td></td><td></td><td></td><td></td><td class="center">○ △ ×</td><td></td></tr>
+      <tr><th>금</th><td></td><td></td><td></td><td></td><td></td><td class="center">○ △ ×</td><td></td></tr>
+      <tr><th>토</th><td></td><td></td><td></td><td></td><td></td><td class="center">○ △ ×</td><td></td></tr>
+      <tr><th>일</th><td></td><td></td><td></td><td></td><td></td><td class="center">○ △ ×</td><td></td></tr>
+      <tr><th>합계</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="row">
+    <div class="sec">
+      <div class="sec-h">주간 통계</div>
+      <table class="num">
+        <tr><td class="lbl">시작 잔고</td><td></td></tr>
+        <tr><td class="lbl">종료 잔고</td><td></td></tr>
+        <tr><td class="lbl">주간 수익률</td><td style="text-align:right">%</td></tr>
+        <tr><td class="lbl">승률</td><td style="text-align:right">%</td></tr>
+        <tr><td class="lbl">평균 수익</td><td></td></tr>
+        <tr><td class="lbl">평균 손실</td><td></td></tr>
+        <tr><td class="lbl">손익비</td><td><span class="hint">평균 수익 ÷ 평균 손실</span></td></tr>
+        <tr><td class="lbl">최대 수익 거래</td><td></td></tr>
+        <tr><td class="lbl">최대 손실 거래</td><td></td></tr>
+        <tr><td class="lbl">최대 연속 손실</td><td style="text-align:right">회</td></tr>
+      </table>
+    </div>
+    <div class="sec">
+      <div class="sec-h">전략(셋업)별 성과</div>
+      <table class="num">
+        <tr><th style="width:30mm">전략 / 셋업</th><th>거래</th><th>승률</th><th>손익</th></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">자주 한 실수 <small>해당 횟수를 바를 정(正)자로 표시</small></div>
+    <table class="num">
+      <tr><td class="lbl" style="width:30mm">손절 미루기</td><td></td><td class="lbl" style="width:30mm">추격 매수</td><td></td></tr>
+      <tr><td class="lbl">너무 이른 익절</td><td></td><td class="lbl">과도한 비중</td><td></td></tr>
+      <tr><td class="lbl">복수 매매</td><td></td><td class="lbl">계획 외 종목</td><td></td></tr>
+      <tr><td class="lbl">기타:</td><td></td><td class="lbl">기타:</td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="sec" style="flex:1; display:flex; flex-direction:column">
+    <div class="sec-h">이번 주 돌아보기</div>
+    <div class="lines" style="flex:1">
+      <div>가장 잘한 매매:</div><div></div><div>가장 아쉬운 매매:</div><div></div><div>다음 주 개선할 점 (1~3가지):</div><div>1.</div><div>2.</div><div>3.</div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
