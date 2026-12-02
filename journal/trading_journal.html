@@ -30,7 +30,7 @@
   .lines { padding: 0 2mm; }
   .lines div { height: 6.5mm; border-bottom: 1px dotted #999; font-size: 8pt; color: #333; padding-top: 1.2mm; }
   .lines[style*="flex"] { display: flex; flex-direction: column; }
-  .lines[style*="flex"] div { flex: 1; height: auto; min-height: 6.5mm; }
+  .lines[style*="flex"] div { flex: 1; height: auto; min-height: 5.8mm; }
   .lines div:last-child { border-bottom: none; }
   .chk { display: inline-block; width: 3mm; height: 3mm; border: 1px solid #333; vertical-align: -0.4mm; margin-right: 1mm; }
   .checks { padding: 1.2mm 2mm; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2mm 3mm; font-size: 8.3pt; }
@@ -41,7 +41,7 @@
   .hint { font-size: 7pt; color: #666; }
   .center { text-align: center; }
   .num td { height: 7mm; }
-  .memo { font-size: 8pt; border-left: 3px solid #111; padding: 0.8mm 2mm; background: #f6f6f6; }
+  .memo { font-size: 7.6pt; line-height: 1.38; border-left: 3px solid #111; padding: 0.6mm 2mm; background: #f6f6f6; }
   .ck td { padding: 0.7mm 1.5mm; }
   .ck .it { background: #f3f3f3; vertical-align: middle; display: table-cell; }
   .ck .it .key { font-size: 15pt; float: left; width: 9mm; line-height: 1; margin-top: 0.3mm; }
@@ -49,7 +49,7 @@
   .ck .it .no { display: inline-block; font-size: 7pt; color: #555; }
   .ck .lblrow { font-weight: 700; font-size: 8.5pt; height: 7mm; }
   .ck .opt { font-size: 7.8pt; line-height: 1.5; }
-  .ck .v { margin-top: 0.3mm; border-top: 1px dotted #aaa; font-size: 7.3pt; color: #333; text-align: right; line-height: 1.6; }
+  .ck .v { margin-top: 0.2mm; border-top: 1px dotted #aaa; font-size: 7.1pt; color: #333; text-align: right; line-height: 1.45; }
   .ck th .sm { font-size: 6.5pt; color: #666; }
   .ck th { font-size: 9.5pt; }
   .ck th .tw { font-size: 7.5pt; font-weight: 700; color: #111; border: 1px solid #111; display: inline-block; padding: 0 1.2mm; margin-top: 0.4mm; }
@@ -62,7 +62,7 @@
   .cal td { padding: 0.8mm 1mm; position: relative; }
   .cal .d { height: 6mm; width: 8mm; border-bottom: 1px solid #999; }
   .cal .codes { position: absolute; bottom: 1mm; left: 1mm; right: 1mm; display: flex; flex-wrap: wrap; gap: 0.6mm 1.4mm; font-size: 6.3pt; color: #555; }
-  .motto .big { font-size: 15pt; font-weight: 700; text-align: center; line-height: 1.4; padding: 1.5mm 0; border-top: 1px solid #111; border-bottom: 1px solid #111; }
+  .motto .big { font-size: 15pt; font-weight: 700; text-align: center; line-height: 1.35; padding: 0.6mm 0; border-top: 1px solid #111; border-bottom: 1px solid #111; }
   .motto .big .sub { font-size: 10.5pt; font-weight: 500; color: #333; margin-top: 0.5mm; }
   .motto .big u { text-underline-offset: 1.2mm; text-decoration-thickness: 1.5px; }
   .motto .mn { font-size: 18pt; font-weight: 700; text-align: center; letter-spacing: 2mm; padding: 0.5mm 0 0.3mm; }
@@ -76,7 +76,7 @@
   .motto .rule { background: #f0f0f0; border-top: 1px solid #333; padding: 1mm 2mm; font-size: 9.5pt; text-align: center; }
   .motto .rule.concl { background: #111; color: #fff; font-size: 10.5pt; }
   .motto .lst { padding: 1.2mm 3mm; font-size: 9.5pt; line-height: 1.7; }
-  .motto .big2 { font-size: 11pt; padding: 1.1mm 4mm; border-bottom: 1px dotted #bbb; }
+  .motto .big2 { font-size: 10.2pt; padding: 0.7mm 4mm; border-bottom: 1px dotted #bbb; }
   .motto .big2:last-child { border-bottom: none; }
   .motto .row > .sec { display: flex; flex-direction: column; }
   .motto .row > .sec > .rule { margin-top: auto; }
@@ -131,6 +131,7 @@
     <div class="sec-h">④ 포지션 관리</div>
     <div class="big2">이익이 나면 <b>본절에 스탑</b> — 원금을 지킨다.</div>
     <div class="big2">이익 중인 포지션은 <b>빨리 팔지 않는다</b>.</div>
+    <div class="big2"><b>정해진 금액으로만</b> 매매한다. 정해진 금액을 <b>초과해서 매수하면 안 된다</b>.</div>
     <div class="big2" style="background:#111;color:#fff"><b>스탑로스는 필수.</b> 들어가기 전에 정하고, 진입과 동시에 걸고, 지킨다.</div>
   </div>
 
@@ -195,6 +196,7 @@
         <tr><td class="lbl">종료 잔고</td><td></td></tr>
         <tr><td class="lbl">일 손익 / %</td><td style="text-align:right">/ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;%</td></tr>
         <tr><td class="lbl">일 손실 한도</td><td></td></tr>
+        <tr><td class="lbl">1회 매매 금액</td><td style="text-align:right"><span class="hint">초과 금지</span></td></tr>
         <tr><td class="lbl">목표 시드 +2%</td><td style="text-align:right"><span class="chk"></span>달성</td></tr>
       </table>
     </div>
@@ -265,7 +267,7 @@
       <div class="checks">
         <div><span class="chk"></span>계획한 종목만 매매</div>
         <div><span class="chk"></span><b>스탑로스 걸고 지킴</b></div>
-        <div><span class="chk"></span>정해진 비중 지킴</div>
+        <div><span class="chk"></span><b>정해진 금액만 매수</b></div>
         <div><span class="chk"></span>뇌동매매 없음</div>
         <div><span class="chk"></span>복수매매 없음</div>
         <div><span class="chk"></span>일 손실한도 준수</div>
@@ -293,7 +295,7 @@
     <div class="meta"><span>20<span class="blank" style="min-width:8mm"></span>년 <span class="blank" style="min-width:8mm"></span>월 <span class="blank" style="min-width:8mm"></span>일 (<span class="blank" style="min-width:6mm"></span>)</span>
     <span><span class="chk"></span>서머타임 <span class="chk"></span>겨울</span></div>
   </div>
-  <div class="memo"><b style="font-size:9.5pt">시장이 명확히 방향을 보여줄 때만 들어간다. 매수 우위 · 매도 우위를 확인하고 들어가고, 확인이 안 되면 들어가지 않는다.</b><br><b>1시간봉 캔들 기준. 장대 양봉·장대 음봉 = 마켓메이커의 방향.</b> 칸마다 <b>매수·매도·중립</b>에 동그라미.<br><b>7개 중 같은 방향 3개 이상 → 매수 우위 / 매도 우위.</b> 둘 다 2개 이하면 관망. <br><b>3개 장마다 각각 작성.</b> <b>깨</b> = 각 장의 시작 1시간 캔들 (아시아 09:00 · 유럽 16:00 · 미국 23:30) · <b>07:00~08:00 휴장</b> · 서머타임 −1시간<br><b>각 장 시작 2시간 후 30분~1시간만 매매 → 목표 시드 +2%.</b><br><b>박스권·볼린저 밴드 좁혀진 구간은 매매하지 않는다 — 한 방향으로 출발할 때 반드시 크게 당한다.</b><br><b>스탑로스는 필수 (진입과 동시에). 포지션 관리: 이익 나면 본절에 스탑 → 원금 지키기. 이익 중인 포지션은 일찍 팔지 않는다.</b></div>
+  <div class="memo"><b style="font-size:9.5pt">시장이 명확히 방향을 보여줄 때만 들어간다. 매수 우위 · 매도 우위를 확인하고 들어가고, 확인이 안 되면 들어가지 않는다.</b><br><b>1시간봉 캔들 기준. 장대 양봉·장대 음봉 = 마켓메이커의 방향.</b> 칸마다 <b>매수·매도·중립</b>에 동그라미.<br><b>7개 중 같은 방향 3개 이상 → 매수 우위 / 매도 우위.</b> 둘 다 2개 이하면 관망. <br><b>3개 장마다 각각 작성.</b> <b>깨</b> = 각 장의 시작 1시간 캔들 (아시아 09:00 · 유럽 16:00 · 미국 23:30) · <b>07:00~08:00 휴장</b> · 서머타임 −1시간<br><b>각 장 시작 2시간 후 30분~1시간만 매매 → 목표 시드 +2%.</b><br><b>박스권·볼린저 밴드 좁혀진 구간은 매매하지 않는다 — 한 방향으로 출발할 때 반드시 크게 당한다.</b><br><b>스탑로스는 필수 (진입과 동시에). 정해진 금액으로만 매매 (초과 금지). 포지션 관리: 이익 나면 본절에 스탑 → 원금 지키기. 이익 중인 포지션은 일찍 팔지 않는다.</b></div>
   <div class="sec avoid">
     <div class="sec-h">오늘 피해야 하는 날인가? <small>하나라도 해당되면 <b>매매 금지</b> — 근거 체크하지 않음</small></div>
     <div class="avoid-grid"><div><span class="chk"></span><b>FOMC 회의</b> <span class="hint">연 8회 · 6주 간격 · 발표 04:00</span></div><div><span class="chk"></span><b>실업수당 청구건수</b> <span class="hint">매주 목 22:30 (미 동부 08:30)</span></div><div><span class="chk"></span><b>비농업 고용(NFP)</b> <span class="hint">매월 첫째 금 22:30 (미 동부 08:30)</span></div><div><span class="chk"></span><b>원유 재고(EIA)</b> <span class="hint">수 밤 → 목 00:30 (미 동부 수 10:30)</span></div><div><span class="chk"></span><b>소비자물가(CPI)</b> <span class="hint">매월 중순 22:30 (미 동부 08:30)</span></div><div><span class="chk"></span><b>옵션 만기</b> <span class="hint">주식: 셋째 금 / BTC: 마지막 금 17:00</span></div></div>
@@ -420,7 +422,7 @@
     <div class="sec-h">자주 한 실수 <small>해당 횟수를 바를 정(正)자로 표시</small></div>
     <table class="num">
       <tr><td class="lbl" style="width:30mm">손절 미루기</td><td></td><td class="lbl" style="width:30mm">추격 매수</td><td></td></tr>
-      <tr><td class="lbl">너무 이른 익절</td><td></td><td class="lbl">과도한 비중</td><td></td></tr>
+      <tr><td class="lbl">너무 이른 익절</td><td></td><td class="lbl">정해진 금액 초과</td><td></td></tr>
       <tr><td class="lbl">복수 매매</td><td></td><td class="lbl">계획 외 종목</td><td></td></tr>
       <tr><td class="lbl">본절 스탑 안 걸음</td><td></td><td class="lbl">기타:</td><td></td></tr>
     </table>
