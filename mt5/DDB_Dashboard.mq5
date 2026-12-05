@@ -36,6 +36,9 @@ input int    InpSqueezeLookback = 120; // 볼린저 수축 비교 봉 수
 input double InpSqueezePct   = 20.0;   // 밴드폭이 최근 하위 % 이하면 수축(좁혀짐)
 input int    InpBoxKeepBars  = 72;     // 수축이 끝난 뒤 몇 봉까지 박스로 볼지 (돌파비 없으면)
 input double InpNearATR      = 0.5;    // LVP 근접: ATR x 이 값 이내면 저항·지지 근접
+input double InpWMTolATR     = 0.5;    // W·M: 두 바닥(꼭지) 높이 차이 <= ATR x 이 값
+input double InpWMDepthATR   = 1.0;    // W·M: 넥라인까지 깊이 >= ATR x 이 값
+input int    InpWMMaxBars    = 40;     // W·M: 첫 바닥(꼭지)이 최근 몇 봉 안
 //--- 피해야 하는 날
 input bool   InpUseCalendar  = true;   // MT5 경제 캘린더 사용
 input string InpCalCodes     = "interest-rate-decision,cpi,nonfarm-payrolls,initial-jobless-claims,crude-oil"; // 캘린더 이벤트 코드 (일부만 맞아도 됨)
@@ -516,6 +519,51 @@ int Compute(int i, int kaeSig, int &sig[], string &note,
    bool bear = (b1 > 0 && b2 > 0 && b1 <= 10 && r[b1].close > r[b2].close && rs[b1] < rs[b2]);
    if(bull && !bear) { sig[5] = 1;  note += "상승 다이버 "; }
    if(bear && !bull) { sig[5] = -1; note += "하락 다이버 "; }
+
+   //--- 6-2. 격: W 패턴 (쌍바닥) / M 패턴 (쌍봉) — 넥라인 종가 돌파로 확정
+   int wm = 0; double neckW = 0, neckM = 0;
+   if(p1 > 0 && p2 > 0 && p2 - p1 >= 3 && p2 <= InpWMMaxBars &&
+      MathAbs(r[p1].low - r[p2].low) <= InpWMTolATR * atr)
+   {
+      neckW = r[p1].high;
+      for(int k = p1; k <= p2; k++) if(r[k].high > neckW) neckW = r[k].high;
+      if(neckW - MathMin(r[p1].low, r[p2].low) >= InpWMDepthATR * atr)
+      {
+         bool brk = false;
+         for(int k = 1; k < p1 && k <= 10; k++)
+            if(r[k].close > neckW && r[k + 1].close <= neckW) { brk = true; break; }
+         if(brk && c1 > neckW) { wm = 1; note += "W 확정 "; }
+         else if(c1 <= neckW && p1 <= 10) note += "W 형성중(넥 " + DoubleToString(neckW, dg) + ") ";
+         else neckW = 0;
+      }
+      else neckW = 0;
+   }
+   if(q1 > 0 && q2 > 0 && q2 - q1 >= 3 && q2 <= InpWMMaxBars &&
+      MathAbs(r[q1].high - r[q2].high) <= InpWMTolATR * atr)
+   {
+      neckM = r[q1].low;
+      for(int k = q1; k <= q2; k++) if(r[k].low < neckM) neckM = r[k].low;
+      if(MathMax(r[q1].high, r[q2].high) - neckM >= InpWMDepthATR * atr)
+      {
+         bool brk = false;
+         for(int k = 1; k < q1 && k <= 10; k++)
+            if(r[k].close < neckM && r[k + 1].close >= neckM) { brk = true; break; }
+         if(brk && c1 < neckM) { wm = (wm == 1 ? 0 : -1); note += "M 확정 "; }
+         else if(c1 >= neckM && q1 <= 10) note += "M 형성중(넥 " + DoubleToString(neckM, dg) + ") ";
+         else neckM = 0;
+      }
+      else neckM = 0;
+   }
+   if(wm != 0)
+   {
+      if(sig[5] == 0) sig[5] = wm;
+      else if(sig[5] != wm) sig[5] = 0;      // 다이버전스와 반대면 중립
+   }
+   if(s == _Symbol)
+   {
+      HLine("neckW", neckW, C_BUY,  "W 넥라인");
+      HLine("neckM", neckM, C_SELL, "M 넥라인");
+   }
 
    //--- 7. 깨: 현재 장 시작 1시간 캔들 돌파
    sig[6] = kaeSig;
